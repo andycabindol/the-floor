@@ -4,14 +4,12 @@ data/sourcing
 data/seed/content.full.json
 .data
 .next
-node_modules
 coverage
 test-results
 playwright-report
 certificates
 e2e
 tests
-scripts/content
 *.pem
 .env*
 !.env.example
